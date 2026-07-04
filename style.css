@@ -1,0 +1,27 @@
+input{
+    padding:10px;
+    width:250px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+#message{
+    font-size:18px;
+    font-weight:bold;
+}
+
+#about, #contact{
+    width:80%;
+    margin:30px auto;
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+#about h2,
+#contact h2{
+    color:#006400;
+}
